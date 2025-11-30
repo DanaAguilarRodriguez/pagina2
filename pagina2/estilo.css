@@ -1,0 +1,52 @@
+ .boton {
+      background-color: #45e529;
+      color: rgb(0, 0, 0);
+      border: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s ease, transform 0.3s ease;
+    }
+body {
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+  background-color: #9dff68;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2 {
+  margin-top: 20px;
+  color: #333;
+}
+
+.botones {
+  margin: 20px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  margin: 10px;
+  background-color: #4dcb3f;
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background-color 0.3s;
+}
+.btn:hover {
+  background-color: #76d97e;
+}
+
+.galeria {
+  width: 220px;
+  height: auto;
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+  transform-style: preserve-3d;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.estilo1:hover {
+  transform: rotateY(15deg) scale(1.1);
+  box-shadow: 0 10px 20px rgba(62, 255, 19, 0.3);
+}
